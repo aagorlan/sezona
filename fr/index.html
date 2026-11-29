@@ -40,28 +40,21 @@
       "description": "Un planificateur de jardin et de potager selon le climat de votre terrain : dates de gelée, semis et repiquage, alertes météo et assistant IA.",
       "applicationCategory": "LifestyleApplication",
       "operatingSystem": "Android",
-      "inLanguage": ["fr"],
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+      "inLanguage": [
+        "fr"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
       "downloadUrl": "https://play.google.com/store/apps/details?id=app.sezona"
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        { "@type": "Question", "name": "Quand a lieu la dernière gelée dans mon jardin ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Indiquez à Sezona où se trouve votre terrain. D'après la météo des 30 dernières années, l'application calcule quand ont lieu en général chez vous la dernière gelée de printemps et la première gelée d'automne, la durée de la saison et la chaleur apportée par l'été." } },
-        { "@type": "Question", "name": "Quand faire les semis en intérieur ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "La date des semis se calcule à rebours depuis le repiquage, et le repiquage depuis la dernière gelée de printemps sur votre terrain. Sezona le fait pour chaque culture et vous rappelle quand semer." } },
-        { "@type": "Question", "name": "Faut-il un compte ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Non. Votre terrain, vos plantations et vos notes restent chiffrés sur votre téléphone. Rien n'est envoyé au serveur sans votre accord." } },
-        { "@type": "Question", "name": "Combien ça coûte ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "L'application est gratuite. Le catalogue complet des plantes sur le serveur et l'IA du projet sont inclus dans l'abonnement ; les 30 premiers jours sont gratuits. Vous pouvez aussi utiliser l'assistant IA avec votre propre clé." } }
-      ]
     }
   ]
 }
 </script>
 </head>
-<body>
+<body class="home-page">
 <div class="wrap">
   <header>
     <a class="brand" href="/fr/"><img src="/icon.png" alt="" width="40" height="40">Sezona</a>
@@ -74,6 +67,7 @@
     </nav>
   </header>
 
+  <div class="home-layout">
   <main>
     <div class="hero">
       <div>
@@ -124,18 +118,33 @@
       </ol>
     </section>
 
-    <section class="faq">
-      <h2>Questions</h2>
-      <details><summary>Quand a lieu la dernière gelée dans mon jardin ?</summary>
-        <p>Indiquez à Sezona où se trouve votre terrain. D'après la météo des 30 dernières années, l'application calcule quand ont lieu en général chez vous la dernière gelée de printemps et la première gelée d'automne, la durée de la saison et la chaleur apportée par l'été.</p></details>
-      <details><summary>Quand faire les semis en intérieur ?</summary>
-        <p>La date des semis se calcule à rebours depuis le repiquage, et le repiquage depuis la dernière gelée de printemps sur votre terrain. Sezona le fait pour chaque culture et vous rappelle quand semer.</p></details>
-      <details><summary>Faut-il un compte ?</summary>
-        <p>Non. Votre terrain, vos plantations et vos notes restent chiffrés sur votre téléphone. Rien n'est envoyé au serveur sans votre accord.</p></details>
-      <details><summary>Combien ça coûte ?</summary>
-        <p>L'application est gratuite. Le catalogue complet des plantes sur le serveur et l'IA du projet sont inclus dans l'abonnement ; les 30 premiers jours sont gratuits. Vous pouvez aussi utiliser l'assistant IA avec votre propre clé.</p></details>
-    </section>
+
   </main>
+<aside class="editorial-sidebar" aria-label="Ressources Sezona">
+  <section><h2>Sezona sur d’autres plateformes</h2><ul class="resource-list"><li><a href="https://www.facebook.com/sezonaapp/">Facebook</a></li><li><a href="https://www.instagram.com/sezonaapp/">Instagram</a></li><li><a href="https://www.saashub.com/sezona-climate">SaaSHub</a></li><li><a href="https://dzen.ru/a/awrfFbX3pgOSalbb">Dzen</a></li><li><a href="https://vk.ru/sezonaapp">VKontakte</a></li></ul></section>
+  <section><h2>Ressources Sezona</h2><ul class="resource-list"><li><a href="https://climate.sezonaapp.com/fr/">Climat et dates</a></li><li><a href="/fr/help/">Aide de l’application</a></li><li><a href="/fr/articles/">Tous les articles</a></li><li><a href="/fr/posts/">Toutes les publications</a></li></ul></section>
+  <section><h2>Derniers articles</h2><ul class="story-list">
+<li><a class="story-card" href="/fr/articles/tomato-sowing/">
+  <img src="/media/tomato-sowing.jpg" alt="" width="1280" height="720" loading="lazy">
+  <div><strong>Quand semer les tomates ? Partez de la date de plantation</strong><p>Estimez le semis selon la date de plantation, l’âge des plants et la durée de germination.</p></div>
+</a></li>
+<li><a class="story-card" href="/fr/articles/watermelon-cold-frame/">
+  <img src="/media/watermelon-cold-frame.jpg" alt="" width="1280" height="720" loading="lazy">
+  <div><strong>Cultiver la pastèque en pleine terre ou sous châssis</strong><p>Six villes pour comprendre quand un châssis peut aider.</p></div>
+</a></li>
+</ul><a href="/fr/articles/">Tous les articles</a></section>
+  <section><h2>Dernières publications</h2><ul class="story-list">
+<li><a class="story-card" href="/fr/posts/crop-rotation/">
+  <img src="/media/crop-rotation.jpg" alt="" width="1254" height="1254" loading="lazy">
+  <div><strong>Que poussait-il dans chaque planche ?</strong></div>
+</a></li>
+<li><a class="story-card" href="/fr/posts/meet-sezona/">
+  <img src="/media/meet-sezona.jpg" alt="" width="1254" height="1254" loading="lazy">
+  <div><strong>Découvrez Sezona</strong></div>
+</a></li>
+</ul><a href="/fr/posts/">Toutes les publications</a></section>
+</aside>
+  </div>
 
   <footer>
     <span>© 2026 Sezona</span>
