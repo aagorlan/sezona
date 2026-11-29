@@ -40,29 +40,25 @@
       "description": "Календарь работ в саду и огороде по климату участка: даты заморозков, сроки посева и высадки, погода с предупреждениями, ИИ-помощник.",
       "applicationCategory": "LifestyleApplication",
       "operatingSystem": "Android",
-      "inLanguage": ["ru", "en"],
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "RUB" },
+      "inLanguage": [
+        "ru",
+        "en"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "RUB"
+      },
       "downloadUrl": "https://play.google.com/store/apps/details?id=app.sezona",
-      "sameAs": ["https://vk.ru/sezonaapp"]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        { "@type": "Question", "name": "Как узнать даты заморозков на своём участке?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Укажите в Sezona, где участок. Приложение по погоде за последние 30 лет рассчитает, когда у вас обычно последний весенний и первый осенний заморозок, сколько длится сезон и сколько тепла набирается за лето." } },
-        { "@type": "Question", "name": "Когда сажать рассаду?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Срок посева рассады считается назад от даты высадки, а высадка — от даты последнего весеннего заморозка на вашем участке. Sezona делает этот расчёт для каждой культуры и напоминает, когда пора сеять." } },
-        { "@type": "Question", "name": "Нужна ли регистрация?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Нет. Участок, посадки и заметки хранятся на телефоне в зашифрованном виде. На сервер что-то уходит только с вашего согласия." } },
-        { "@type": "Question", "name": "Сколько стоит приложение?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Приложение бесплатное. Полный справочник на сервере и ИИ проекта — по подписке, первые 30 дней бесплатно. ИИ-помощник можно подключить и по своему ключу." } }
+      "sameAs": [
+        "https://vk.ru/sezonaapp"
       ]
     }
   ]
 }
 </script>
 </head>
-<body>
+<body class="home-page">
 <div class="wrap">
   <header>
     <a class="brand" href="/"><img src="/icon.png" alt="" width="40" height="40">Sezona</a>
@@ -75,6 +71,7 @@
     </nav>
   </header>
 
+  <div class="home-layout">
   <main>
     <div class="hero">
       <div>
@@ -126,18 +123,33 @@
       </ol>
     </section>
 
-    <section class="faq">
-      <h2>Вопросы</h2>
-      <details><summary>Как узнать даты заморозков на своём участке?</summary>
-        <p>Укажите в Sezona, где участок. Приложение по погоде за последние 30 лет рассчитает, когда у вас обычно последний весенний и первый осенний заморозок, сколько длится сезон и сколько тепла набирается за лето.</p></details>
-      <details><summary>Когда сажать рассаду?</summary>
-        <p>Срок посева рассады считается назад от даты высадки, а высадка — от даты последнего весеннего заморозка на вашем участке. Sezona делает этот расчёт для каждой культуры и напоминает, когда пора сеять.</p></details>
-      <details><summary>Нужна ли регистрация?</summary>
-        <p>Нет. Участок, посадки и заметки хранятся на телефоне в зашифрованном виде. На сервер что-то уходит только с вашего согласия.</p></details>
-      <details><summary>Сколько стоит приложение?</summary>
-        <p>Приложение бесплатное. Полный справочник на сервере и ИИ проекта — по подписке, первые 30 дней бесплатно. ИИ-помощник можно подключить и по своему ключу.</p></details>
-    </section>
+
   </main>
+<aside class="editorial-sidebar" aria-label="Ресурсы Sezona">
+  <section><h2>Внешние ресурсы</h2><ul class="resource-list"><li><a href="https://vk.ru/sezonaapp">ВКонтакте</a></li><li><a href="https://dzen.ru/a/awrfFbX3pgOSalbb">Дзен</a></li><li><a href="https://www.facebook.com/sezonaapp/">Facebook</a></li><li><a href="https://www.instagram.com/sezonaapp/">Instagram</a></li><li><a href="https://www.saashub.com/sezona-climate">SaaSHub</a></li></ul></section>
+  <section><h2>Ресурсы Sezona</h2><ul class="resource-list"><li><a href="https://climate.sezonaapp.com/ru/">Климат и сроки</a></li><li><a href="/help/">Помощник по приложению</a></li><li><a href="/articles/">Все статьи</a></li><li><a href="/posts/">Все посты</a></li></ul></section>
+  <section><h2>Последние статьи</h2><ul class="story-list">
+<li><a class="story-card" href="/articles/tomato-sowing/">
+  <img src="/media/tomato-sowing.jpg" alt="" width="1280" height="720" loading="lazy">
+  <div><strong>Когда сеять томаты на рассаду: считаем от даты высадки</strong><p>Как наметить окно посева по дате высадки, возрасту рассады и времени на всходы.</p></div>
+</a></li>
+<li><a class="story-card" href="/articles/watermelon-cold-frame/">
+  <img src="/media/watermelon-cold-frame.jpg" alt="" width="1280" height="720" loading="lazy">
+  <div><strong>Арбуз на даче: где хватит открытой грядки, а где пригодится парник?</strong><p>Шесть городов, три сценария выращивания и один способ проверить свой участок.</p></div>
+</a></li>
+</ul><a href="/articles/">Все статьи</a></section>
+  <section><h2>Последние посты</h2><ul class="story-list">
+<li><a class="story-card" href="/posts/crop-rotation/">
+  <img src="/media/crop-rotation.jpg" alt="" width="1254" height="1254" loading="lazy">
+  <div><strong>Помните, что росло на каждой грядке?</strong></div>
+</a></li>
+<li><a class="story-card" href="/posts/meet-sezona/">
+  <img src="/media/meet-sezona.jpg" alt="" width="1254" height="1254" loading="lazy">
+  <div><strong>Знакомьтесь, Sezona</strong></div>
+</a></li>
+</ul><a href="/posts/">Все посты</a></section>
+</aside>
+  </div>
 
   <footer>
     <span>© 2026 Sezona</span>

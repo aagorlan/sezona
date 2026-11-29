@@ -40,28 +40,21 @@
       "description": "Ein Planer für Garten und Gemüsebeet nach dem Klima Ihres Gartens: Frostdaten, Aussaat- und Pflanztermine, Wetterwarnungen und ein KI-Helfer.",
       "applicationCategory": "LifestyleApplication",
       "operatingSystem": "Android",
-      "inLanguage": ["de"],
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+      "inLanguage": [
+        "de"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
       "downloadUrl": "https://play.google.com/store/apps/details?id=app.sezona"
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        { "@type": "Question", "name": "Wann ist der letzte Frost in meinem Garten?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Geben Sie in Sezona an, wo Ihr Garten liegt. Aus dem Wetter der letzten 30 Jahre berechnet die App, wann bei Ihnen meist der letzte Frühjahrs- und der erste Herbstfrost ist, wie lang die Saison dauert und wie viel Wärme der Sommer bringt." } },
-        { "@type": "Question", "name": "Wann sollte ich Pflanzen vorziehen?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Der Termin fürs Vorziehen wird vom Auspflanzen zurückgerechnet, das Auspflanzen vom letzten Frühjahrsfrost in Ihrem Garten. Sezona macht das für jede Kultur und erinnert Sie, wenn es Zeit zur Aussaat ist." } },
-        { "@type": "Question", "name": "Brauche ich ein Konto?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Nein. Garten, Pflanzungen und Notizen bleiben verschlüsselt auf Ihrem Handy. Ohne Ihre Zustimmung geht nichts an den Server." } },
-        { "@type": "Question", "name": "Was kostet die App?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Die App ist kostenlos. Der vollständige Pflanzenkatalog auf dem Server und die KI des Projekts gibt es im Abo; die ersten 30 Tage sind kostenlos. Den KI-Helfer können Sie auch mit Ihrem eigenen Schlüssel nutzen." } }
-      ]
     }
   ]
 }
 </script>
 </head>
-<body>
+<body class="home-page">
 <div class="wrap">
   <header>
     <a class="brand" href="/de/"><img src="/icon.png" alt="" width="40" height="40">Sezona</a>
@@ -74,6 +67,7 @@
     </nav>
   </header>
 
+  <div class="home-layout">
   <main>
     <div class="hero">
       <div>
@@ -124,18 +118,33 @@
       </ol>
     </section>
 
-    <section class="faq">
-      <h2>Fragen</h2>
-      <details><summary>Wann ist der letzte Frost in meinem Garten?</summary>
-        <p>Geben Sie in Sezona an, wo Ihr Garten liegt. Aus dem Wetter der letzten 30 Jahre berechnet die App, wann bei Ihnen meist der letzte Frühjahrs- und der erste Herbstfrost ist, wie lang die Saison dauert und wie viel Wärme der Sommer bringt.</p></details>
-      <details><summary>Wann sollte ich Pflanzen vorziehen?</summary>
-        <p>Der Termin fürs Vorziehen wird vom Auspflanzen zurückgerechnet, das Auspflanzen vom letzten Frühjahrsfrost in Ihrem Garten. Sezona macht das für jede Kultur und erinnert Sie, wenn es Zeit zur Aussaat ist.</p></details>
-      <details><summary>Brauche ich ein Konto?</summary>
-        <p>Nein. Garten, Pflanzungen und Notizen bleiben verschlüsselt auf Ihrem Handy. Ohne Ihre Zustimmung geht nichts an den Server.</p></details>
-      <details><summary>Was kostet die App?</summary>
-        <p>Die App ist kostenlos. Der vollständige Pflanzenkatalog auf dem Server und die KI des Projekts gibt es im Abo; die ersten 30 Tage sind kostenlos. Den KI-Helfer können Sie auch mit Ihrem eigenen Schlüssel nutzen.</p></details>
-    </section>
+
   </main>
+<aside class="editorial-sidebar" aria-label="Sezona-Angebote">
+  <section><h2>Sezona auf anderen Plattformen</h2><ul class="resource-list"><li><a href="https://www.facebook.com/sezonaapp/">Facebook</a></li><li><a href="https://www.instagram.com/sezonaapp/">Instagram</a></li><li><a href="https://www.saashub.com/sezona-climate">SaaSHub</a></li><li><a href="https://dzen.ru/a/awrfFbX3pgOSalbb">Dzen</a></li><li><a href="https://vk.ru/sezonaapp">VKontakte</a></li></ul></section>
+  <section><h2>Sezona-Angebote</h2><ul class="resource-list"><li><a href="https://climate.sezonaapp.com/de/">Klima und Termine</a></li><li><a href="/de/help/">Hilfe zur App</a></li><li><a href="/de/articles/">Alle Artikel</a></li><li><a href="/de/posts/">Alle Beiträge</a></li></ul></section>
+  <section><h2>Neueste Artikel</h2><ul class="story-list">
+<li><a class="story-card" href="/de/articles/tomato-sowing/">
+  <img src="/media/tomato-sowing.jpg" alt="" width="1280" height="720" loading="lazy">
+  <div><strong>Wann Tomaten säen? Vom Pflanztermin zurückrechnen</strong><p>So berechnen Sie die Aussaat anhand von Pflanztermin, Alter der Jungpflanzen und Keimdauer.</p></div>
+</a></li>
+<li><a class="story-card" href="/de/articles/watermelon-cold-frame/">
+  <img src="/media/watermelon-cold-frame.jpg" alt="" width="1280" height="720" loading="lazy">
+  <div><strong>Wassermelonen im Freiland oder im Frühbeet anbauen</strong><p>Sechs Städte zeigen, wann ein Frühbeet helfen kann.</p></div>
+</a></li>
+</ul><a href="/de/articles/">Alle Artikel</a></section>
+  <section><h2>Neueste Beiträge</h2><ul class="story-list">
+<li><a class="story-card" href="/de/posts/crop-rotation/">
+  <img src="/media/crop-rotation.jpg" alt="" width="1254" height="1254" loading="lazy">
+  <div><strong>Was wuchs in welchem Beet?</strong></div>
+</a></li>
+<li><a class="story-card" href="/de/posts/meet-sezona/">
+  <img src="/media/meet-sezona.jpg" alt="" width="1254" height="1254" loading="lazy">
+  <div><strong>Das ist Sezona</strong></div>
+</a></li>
+</ul><a href="/de/posts/">Alle Beiträge</a></section>
+</aside>
+  </div>
 
   <footer>
     <span>© 2026 Sezona</span>

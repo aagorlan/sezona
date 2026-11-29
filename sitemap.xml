@@ -2,7 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://sezonaapp.com/</loc>
-    <lastmod>2026-11-17</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/"/>
@@ -12,7 +11,6 @@
   </url>
   <url>
     <loc>https://sezonaapp.com/en/</loc>
-    <lastmod>2026-11-17</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/"/>
@@ -22,7 +20,6 @@
   </url>
   <url>
     <loc>https://sezonaapp.com/de/</loc>
-    <lastmod>2026-11-17</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/"/>
@@ -32,7 +29,6 @@
   </url>
   <url>
     <loc>https://sezonaapp.com/fr/</loc>
-    <lastmod>2026-11-17</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/"/>
@@ -42,12 +38,326 @@
   </url>
   <url>
     <loc>https://sezonaapp.com/es/</loc>
-    <lastmod>2026-11-17</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/help/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/help/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/help/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/help/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/help/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/help/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/help/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/en/help/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/help/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/help/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/help/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/help/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/help/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/help/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/de/help/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/help/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/help/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/help/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/help/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/help/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/help/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/fr/help/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/help/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/help/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/help/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/help/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/help/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/help/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/es/help/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/help/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/help/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/help/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/help/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/help/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/help/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/articles/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/articles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/articles/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/articles/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/articles/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/articles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/articles/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/en/articles/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/articles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/articles/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/articles/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/articles/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/articles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/articles/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/de/articles/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/articles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/articles/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/articles/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/articles/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/articles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/articles/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/fr/articles/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/articles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/articles/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/articles/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/articles/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/articles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/articles/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/es/articles/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/articles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/articles/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/articles/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/articles/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/articles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/articles/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/posts/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/posts/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/posts/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/posts/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/posts/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/posts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/posts/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/en/posts/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/posts/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/posts/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/posts/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/posts/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/posts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/posts/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/de/posts/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/posts/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/posts/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/posts/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/posts/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/posts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/posts/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/fr/posts/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/posts/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/posts/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/posts/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/posts/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/posts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/posts/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/es/posts/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/posts/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/posts/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/posts/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/posts/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/posts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/posts/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/articles/tomato-sowing/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/articles/tomato-sowing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/articles/tomato-sowing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/articles/tomato-sowing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/articles/tomato-sowing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/articles/tomato-sowing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/articles/tomato-sowing/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/en/articles/tomato-sowing/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/articles/tomato-sowing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/articles/tomato-sowing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/articles/tomato-sowing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/articles/tomato-sowing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/articles/tomato-sowing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/articles/tomato-sowing/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/de/articles/tomato-sowing/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/articles/tomato-sowing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/articles/tomato-sowing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/articles/tomato-sowing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/articles/tomato-sowing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/articles/tomato-sowing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/articles/tomato-sowing/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/fr/articles/tomato-sowing/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/articles/tomato-sowing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/articles/tomato-sowing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/articles/tomato-sowing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/articles/tomato-sowing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/articles/tomato-sowing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/articles/tomato-sowing/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/es/articles/tomato-sowing/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/articles/tomato-sowing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/articles/tomato-sowing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/articles/tomato-sowing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/articles/tomato-sowing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/articles/tomato-sowing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/articles/tomato-sowing/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/articles/watermelon-cold-frame/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/articles/watermelon-cold-frame/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/articles/watermelon-cold-frame/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/articles/watermelon-cold-frame/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/articles/watermelon-cold-frame/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/articles/watermelon-cold-frame/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/articles/watermelon-cold-frame/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/en/articles/watermelon-cold-frame/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/articles/watermelon-cold-frame/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/articles/watermelon-cold-frame/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/articles/watermelon-cold-frame/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/articles/watermelon-cold-frame/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/articles/watermelon-cold-frame/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/articles/watermelon-cold-frame/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/de/articles/watermelon-cold-frame/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/articles/watermelon-cold-frame/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/articles/watermelon-cold-frame/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/articles/watermelon-cold-frame/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/articles/watermelon-cold-frame/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/articles/watermelon-cold-frame/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/articles/watermelon-cold-frame/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/fr/articles/watermelon-cold-frame/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/articles/watermelon-cold-frame/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/articles/watermelon-cold-frame/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/articles/watermelon-cold-frame/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/articles/watermelon-cold-frame/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/articles/watermelon-cold-frame/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/articles/watermelon-cold-frame/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/es/articles/watermelon-cold-frame/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/articles/watermelon-cold-frame/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/articles/watermelon-cold-frame/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/articles/watermelon-cold-frame/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/articles/watermelon-cold-frame/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/articles/watermelon-cold-frame/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/articles/watermelon-cold-frame/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/posts/crop-rotation/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/posts/crop-rotation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/posts/crop-rotation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/posts/crop-rotation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/posts/crop-rotation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/posts/crop-rotation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/posts/crop-rotation/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/en/posts/crop-rotation/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/posts/crop-rotation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/posts/crop-rotation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/posts/crop-rotation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/posts/crop-rotation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/posts/crop-rotation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/posts/crop-rotation/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/de/posts/crop-rotation/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/posts/crop-rotation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/posts/crop-rotation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/posts/crop-rotation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/posts/crop-rotation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/posts/crop-rotation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/posts/crop-rotation/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/fr/posts/crop-rotation/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/posts/crop-rotation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/posts/crop-rotation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/posts/crop-rotation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/posts/crop-rotation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/posts/crop-rotation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/posts/crop-rotation/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/es/posts/crop-rotation/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/posts/crop-rotation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/posts/crop-rotation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/posts/crop-rotation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/posts/crop-rotation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/posts/crop-rotation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/posts/crop-rotation/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/posts/meet-sezona/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/posts/meet-sezona/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/posts/meet-sezona/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/posts/meet-sezona/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/posts/meet-sezona/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/posts/meet-sezona/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/posts/meet-sezona/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/en/posts/meet-sezona/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/posts/meet-sezona/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/posts/meet-sezona/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/posts/meet-sezona/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/posts/meet-sezona/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/posts/meet-sezona/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/posts/meet-sezona/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/de/posts/meet-sezona/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/posts/meet-sezona/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/posts/meet-sezona/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/posts/meet-sezona/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/posts/meet-sezona/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/posts/meet-sezona/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/posts/meet-sezona/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/fr/posts/meet-sezona/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/posts/meet-sezona/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/posts/meet-sezona/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/posts/meet-sezona/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/posts/meet-sezona/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/posts/meet-sezona/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/posts/meet-sezona/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/es/posts/meet-sezona/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/posts/meet-sezona/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/posts/meet-sezona/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/posts/meet-sezona/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/posts/meet-sezona/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/posts/meet-sezona/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/posts/meet-sezona/"/>
   </url>
 </urlset>

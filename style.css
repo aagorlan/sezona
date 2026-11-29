@@ -41,3 +41,29 @@ footer a { color: var(--muted); }
 .faq details p { margin: 10px 0 0; color: var(--muted); }
 .note a { color: var(--green); }
 .steps .hint { display: inline-block; margin-top: 6px; font-size: 14px; color: var(--muted); }
+
+.home-layout { display: grid; gap: 32px; align-items: start; }
+.home-layout > main { min-width: 0; }
+.editorial-sidebar { min-width: 0; }
+.editorial-sidebar section { padding: 18px 0; }
+.editorial-sidebar h2 { font-size: 20px; margin-bottom: 12px; }
+.resource-list, .story-list { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 10px; }
+.editorial-sidebar a, .editorial-page a { color: var(--green); overflow-wrap: anywhere; }
+.story-card { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 12px; padding: 10px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; text-decoration: none; line-height: 1.4; }
+.story-card:hover strong { text-decoration: underline; }
+.story-card img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 7px; }
+.story-card p { font-size: 14px; color: var(--muted); margin: 5px 0 0; }
+.editorial-page { max-width: 760px; margin: 28px auto 48px; overflow-wrap: anywhere; }
+.editorial-page h2 { font-size: 24px; margin-top: 28px; }
+.editorial-page .faq { padding: 10px 0; border: 0; }
+.story-cover { margin: 22px 0; }
+.story-cover img { display: block; max-width: 100%; height: auto; border-radius: 14px; }
+.publication-link { margin-top: 26px; padding-top: 16px; border-top: 1px solid var(--line); }
+@media (min-width: 1280px) {
+  .home-page .wrap { max-width: 1280px; }
+  .home-layout { grid-template-columns: minmax(0, 940px) minmax(0, 268px); }
+  .editorial-sidebar { padding-top: 22px; }
+}
+@media (max-width: 420px) {
+  header { flex-wrap: wrap; gap: 10px; }
+}

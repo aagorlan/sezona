@@ -40,28 +40,22 @@
       "description": "A garden and vegetable plot planner timed by your plot's climate: frost dates, when to sow and plant out, weather warnings and an AI helper.",
       "applicationCategory": "LifestyleApplication",
       "operatingSystem": "Android",
-      "inLanguage": ["en", "ru"],
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "inLanguage": [
+        "en",
+        "ru"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
       "downloadUrl": "https://play.google.com/store/apps/details?id=app.sezona"
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        { "@type": "Question", "name": "How do I find the last frost date for my garden?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Tell Sezona where your plot is. From the last 30 years of weather it works out when your last spring frost and first autumn frost usually are, how long your growing season is and how much warmth the summer brings." } },
-        { "@type": "Question", "name": "When should I start seeds indoors?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Seed starting is counted back from planting out, and planting out from your plot's last spring frost. Sezona does this for every crop and reminds you when it's time to sow." } },
-        { "@type": "Question", "name": "Do I need an account?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No. Your plot, plantings and notes are kept on your phone, encrypted. Nothing goes to the server without your consent." } },
-        { "@type": "Question", "name": "How much does it cost?",
-          "acceptedAnswer": { "@type": "Answer", "text": "The app is free. The full plant catalog on the server and the project's AI come with a subscription; the first 30 days are free. You can also connect the AI helper with your own key." } }
-      ]
     }
   ]
 }
 </script>
 </head>
-<body>
+<body class="home-page">
 <div class="wrap">
   <header>
     <a class="brand" href="/en/"><img src="/icon.png" alt="" width="40" height="40">Sezona</a>
@@ -74,6 +68,7 @@
     </nav>
   </header>
 
+  <div class="home-layout">
   <main>
     <div class="hero">
       <div>
@@ -124,18 +119,33 @@
       </ol>
     </section>
 
-    <section class="faq">
-      <h2>Questions</h2>
-      <details><summary>How do I find the last frost date for my garden?</summary>
-        <p>Tell Sezona where your plot is. From the last 30 years of weather it works out when your last spring frost and first autumn frost usually are, how long your growing season is and how much warmth the summer brings.</p></details>
-      <details><summary>When should I start seeds indoors?</summary>
-        <p>Seed starting is counted back from planting out, and planting out from your plot's last spring frost. Sezona does this for every crop and reminds you when it's time to sow.</p></details>
-      <details><summary>Do I need an account?</summary>
-        <p>No. Your plot, plantings and notes are kept on your phone, encrypted. Nothing goes to the server without your consent.</p></details>
-      <details><summary>How much does it cost?</summary>
-        <p>The app is free. The full plant catalog on the server and the project's AI come with a subscription; the first 30 days are free. You can also connect the AI helper with your own key.</p></details>
-    </section>
+
   </main>
+<aside class="editorial-sidebar" aria-label="Sezona resources">
+  <section><h2>Find Sezona also on</h2><ul class="resource-list"><li><a href="https://www.facebook.com/sezonaapp/">Facebook</a></li><li><a href="https://www.instagram.com/sezonaapp/">Instagram</a></li><li><a href="https://www.saashub.com/sezona-climate">SaaSHub</a></li><li><a href="https://dzen.ru/a/awrfFbX3pgOSalbb">Dzen</a></li><li><a href="https://vk.ru/sezonaapp">VKontakte</a></li></ul></section>
+  <section><h2>Sezona resources</h2><ul class="resource-list"><li><a href="https://climate.sezonaapp.com/en/">Climate and dates</a></li><li><a href="/en/help/">App help</a></li><li><a href="/en/articles/">All articles</a></li><li><a href="/en/posts/">All posts</a></li></ul></section>
+  <section><h2>Latest articles</h2><ul class="story-list">
+<li><a class="story-card" href="/en/articles/tomato-sowing/">
+  <img src="/media/tomato-sowing.jpg" alt="" width="1280" height="720" loading="lazy">
+  <div><strong>When to sow tomatoes: count back from planting out</strong><p>Work out your sowing window from the planting date, seedling age and germination time.</p></div>
+</a></li>
+<li><a class="story-card" href="/en/articles/watermelon-cold-frame/">
+  <img src="/media/watermelon-cold-frame.jpg" alt="" width="1280" height="720" loading="lazy">
+  <div><strong>Growing watermelon outdoors or in a cold frame</strong><p>Six cities show when a cold frame can make a difference.</p></div>
+</a></li>
+</ul><a href="/en/articles/">All articles</a></section>
+  <section><h2>Latest posts</h2><ul class="story-list">
+<li><a class="story-card" href="/en/posts/crop-rotation/">
+  <img src="/media/crop-rotation.jpg" alt="" width="1254" height="1254" loading="lazy">
+  <div><strong>What grew in each garden bed?</strong></div>
+</a></li>
+<li><a class="story-card" href="/en/posts/meet-sezona/">
+  <img src="/media/meet-sezona.jpg" alt="" width="1254" height="1254" loading="lazy">
+  <div><strong>Meet Sezona</strong></div>
+</a></li>
+</ul><a href="/en/posts/">All posts</a></section>
+</aside>
+  </div>
 
   <footer>
     <span>© 2026 Sezona</span>
