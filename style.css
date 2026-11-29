@@ -59,9 +59,8 @@ footer a { color: var(--muted); }
 .story-cover { margin: 22px 0; }
 .story-cover img { display: block; max-width: 100%; height: auto; border-radius: 14px; }
 .publication-link { margin-top: 26px; padding-top: 16px; border-top: 1px solid var(--line); }
-@media (min-width: 1280px) {
-  .home-page .wrap { max-width: 1280px; }
-  .home-layout { grid-template-columns: minmax(0, 940px) minmax(0, 268px); }
+@media (min-width: 920px) {
+  .home-layout { grid-template-columns: minmax(0, 1fr) 250px; }
   .editorial-sidebar { padding-top: 22px; }
 }
 @media (max-width: 420px) {
