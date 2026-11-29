@@ -61,6 +61,8 @@ footer a { color: var(--muted); }
 .publication-link { margin-top: 26px; padding-top: 16px; border-top: 1px solid var(--line); }
 @media (min-width: 920px) {
   .home-layout { grid-template-columns: minmax(0, 1fr) 250px; }
+  .editorial-sidebar { margin-top: 32px; }
+  .editorial-sidebar section:first-child { border-top: 0; padding-top: 0; }
 }
 @media (max-width: 420px) {
   header { flex-wrap: wrap; gap: 10px; }
