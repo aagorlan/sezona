@@ -95,3 +95,7 @@ footer a { color: var(--muted); }
   .home-banner .lang a { padding: 3px 5px; }
   .home-content .grid { grid-template-columns: 1fr; }
 }
+
+.publication-date { color: var(--muted); font-size: 14px; }
+.publication-meta { margin: -6px 0 0; }
+.story-card .publication-date { display: block; margin-top: 4px; }
