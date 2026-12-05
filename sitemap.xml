@@ -360,4 +360,49 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/posts/meet-sezona/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/posts/meet-sezona/"/>
   </url>
+  <url>
+    <loc>https://sezonaapp.com/posts/seed-inventory/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/posts/seed-inventory/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/posts/seed-inventory/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/posts/seed-inventory/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/posts/seed-inventory/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/posts/seed-inventory/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/posts/seed-inventory/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/en/posts/seed-inventory/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/posts/seed-inventory/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/posts/seed-inventory/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/posts/seed-inventory/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/posts/seed-inventory/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/posts/seed-inventory/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/posts/seed-inventory/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/de/posts/seed-inventory/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/posts/seed-inventory/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/posts/seed-inventory/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/posts/seed-inventory/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/posts/seed-inventory/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/posts/seed-inventory/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/posts/seed-inventory/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/fr/posts/seed-inventory/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/posts/seed-inventory/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/posts/seed-inventory/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/posts/seed-inventory/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/posts/seed-inventory/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/posts/seed-inventory/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/posts/seed-inventory/"/>
+  </url>
+  <url>
+    <loc>https://sezonaapp.com/es/posts/seed-inventory/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sezonaapp.com/posts/seed-inventory/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sezonaapp.com/en/posts/seed-inventory/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sezonaapp.com/de/posts/seed-inventory/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sezonaapp.com/fr/posts/seed-inventory/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sezonaapp.com/es/posts/seed-inventory/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sezonaapp.com/en/posts/seed-inventory/"/>
+  </url>
 </urlset>
